@@ -1,4 +1,4 @@
-﻿# ==============================
+# ==============================
 # Helpdesk Wi-Fi Cert Reset
 # SSID: WIFI-KONTOR
 # CA  : online-ONLINEDC04-CA
